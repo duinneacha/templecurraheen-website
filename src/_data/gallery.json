@@ -23,10 +23,11 @@
       "category": "general"
     },
     {
-      "src": "/assets/imgs/story_a.jpg",
-      "alt": "Historical documentation view",
+      "src": "/assets/imgs/fr_michael_cotter_fb.png",
+      "alt": "Photograph of Fr. Michael Cotter of the Cotter family of Carhoo, Annsgrove, Carrigtwohill",
       "title": "Fr. Michael Cotter",
-      "description": "Part of the graveyard's historical narrative documentation",
+      "description": "Priest of the Cotter family of Carhoo House, Annsgrove, Carrigtwohill.",
+      "href": "/stories/carhoo-house/",
       "category": "historical"
     },
     {
