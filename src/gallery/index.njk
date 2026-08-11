@@ -120,7 +120,7 @@ description: "Historical and contemporary photographs of Templecurraheen Graveya
         <div class="aspect-w-4 aspect-h-3">
             <img src="{{ image.src | url }}"
                  alt="{{ image.alt }}"
-                 class="w-full h-40 sm:h-48 object-cover {% if not image.href %}cursor-pointer {% endif %}hover:opacity-90 transition-opacity"
+                 class="w-full h-40 sm:h-48 object-cover {% if image.objectPosition == 'top' %}object-top{% else %}object-center{% endif %} {% if not image.href %}cursor-pointer {% endif %}hover:opacity-90 transition-opacity"
                  loading="lazy"
                  data-title="{{ image.title }}"
                  data-description="{{ image.description | stringify }}"

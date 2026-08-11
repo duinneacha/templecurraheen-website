@@ -28,6 +28,7 @@
       "title": "Fr. Michael Cotter",
       "description": "Priest of the Cotter family of Carhoo House, Annsgrove, Carrigtwohill.",
       "href": "/stories/carhoo-house/",
+      "objectPosition": "top",
       "category": "historical"
     },
     {
@@ -107,6 +108,7 @@
       "title": "James Cotter",
       "description": "Drowned 3rd August 1947 at Murphy's Cove, Monatrea, while attempting to rescue Mrs Shanahan and her young daughter.",
       "href": "/stories/double-drowning-tragedy/",
+      "objectPosition": "top",
       "category": "headstones"
     }
   ]
